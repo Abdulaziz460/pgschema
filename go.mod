@@ -30,3 +30,7 @@ require (
 	golang.org/x/text v0.24.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
+
+replace github.com/jackc/pgx/v5 v5.7.5 => patch.socket.dev/gopatch/ea197cea-0056-4154-a6ac-e986aabb05fb/v5 v5.7.5-socketpatch.1
+
+replace golang.org/x/crypto v0.37.0 => patch.socket.dev/gopatch/df0aa42d-5a1d-457a-98c1-d21ba680bb22 v0.37.0-socketpatch.1
